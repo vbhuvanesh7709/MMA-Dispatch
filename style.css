@@ -207,9 +207,11 @@ li {
 }
 
 .fighter-two {
-    background-image: url("https://images.unsplash.com/photo-1564415051543-cb73a746f8b5?w=600");
+    background-image: url("https://www.iba.sport/news/mma-legend-jon-jones-joins-iba-bare-knuckle-as-global-ambassador/");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
 }
-
 .fighter-three {
     background-image: url("https://images.unsplash.com/photo-1517438476312-10d79c077509?w=600");
 }
