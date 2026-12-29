@@ -1,88 +1,62 @@
-/* GENERAL STYLING */
+/* =================================
+   GENERAL STYLING
+================================= */
 
 * {
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
 
-html {
-    min-height: 100%;
-}
-
 body {
     margin: 0;
     min-height: 100vh;
+    padding: 0 25px;
+
+    color: white;
+    font-family: Arial, sans-serif;
 
     background-color: #111;
 
-    background-image: url(
-        "https://raw.githubusercontent.com/vbhuvanesh7709/UFC-Website/main/ufc-background.png"
-    );
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("https://raw.githubusercontent.com/vbhuvanesh7709/UFC-Website/main/ufc-background.png");
 
     background-size: cover;
-    background-position: center center;
+    background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-
-    color: white;
-}
-.fighter-animation {
-    width: 100%;
-    overflow: hidden;
-    margin-top: 20px;
 }
 
-.fighter-animation img {
-    width: 100px;
-    height: 100px;
-    object-fit: contain;
 
-    animation: move-fighter 6s linear infinite alternate;
-}
-
-@keyframes move-fighter {
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(500px);
-    }
-}
-
-<style>
-    body {
-        background-image: url("background.png");
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-attachment: fixed;
-    }
-</style>
-
-/* HEADER */
+/* =================================
+   HEADER
+================================= */
 
 header {
-    background-color: black;
+    background: rgba(0, 0, 0, 0.85);
     padding: 20px;
     text-align: center;
-    border-bottom: 3px solid red;
 }
 
 header h1 {
-    color: red;
-    font-size: 35px;
+    color: #e31b23;
+    font-size: 38px;
     letter-spacing: 3px;
 }
 
 
-/* NAVIGATION */
+/* =================================
+   NAVIGATION
+================================= */
 
 nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 30px;
     margin-top: 20px;
 }
 
@@ -95,11 +69,13 @@ nav a {
 }
 
 nav a:hover {
-    color: red;
+    color: #e31b23;
 }
 
 
-/* FIGHTER ANIMATION */
+/* =================================
+   MOVING FIGHTER
+================================= */
 
 .fighter-animation {
     overflow: hidden;
@@ -130,16 +106,23 @@ nav a:hover {
 }
 
 
-/* HEADINGS */
+/* =================================
+   HEADINGS
+================================= */
 
 h2 {
-    color: red;
-    text-decoration: underline;
+    color: #ff3333;
     margin-bottom: 20px;
 }
 
+h3 {
+    color: white;
+}
 
-/* HOME */
+
+/* =================================
+   HOME SECTION
+================================= */
 
 .welcome {
     padding: 35px 15px;
@@ -147,12 +130,15 @@ h2 {
 }
 
 .welcome a {
-    color: red;
+    color: #ff5555;
     font-weight: bold;
+    text-decoration: none;
 }
 
 
-/* SECTIONS */
+/* =================================
+   SECTIONS
+================================= */
 
 section {
     margin-top: 35px;
@@ -160,36 +146,47 @@ section {
 }
 
 
-/* FIGHTER LIST */
+/* =================================
+   FIGHTER LIST
+================================= */
 
 ol {
-    line-height: 2.2;
+    line-height: 2.5;
     font-size: 18px;
 }
 
 
-/* NEWS */
+/* =================================
+   NEWS SECTION
+================================= */
 
 .today-news {
     float: right;
     width: 240px;
+
     margin: 0 0 20px 25px;
     padding: 15px;
 
-    border: 1px solid red;
+    background: rgba(0, 0, 0, 0.88);
     border-radius: 10px;
-
-    background: rgba(0, 0, 0, 0.85);
 }
 
 .today-news img {
     width: 100%;
     height: auto;
-    border-radius: 5px;
+    border-radius: 6px;
+}
+
+#news::after {
+    content: "";
+    display: block;
+    clear: both;
 }
 
 
-/* TABLES */
+/* =================================
+   TABLES
+================================= */
 
 .table-container {
     width: 100%;
@@ -200,42 +197,42 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
-    background: rgba(0, 0, 0, 0.65);
-}
 
-table, th, td {
-    border: 1px solid white;
+    background: rgba(0, 0, 0, 0.75);
 }
 
 th {
-    background-color: darkred;
+    background: rgba(80, 0, 0, 0.9);
     color: white;
 }
 
 th, td {
     padding: 14px;
     text-align: center;
+
+    border-bottom: 1px solid rgba(255,255,255,0.18);
 }
 
 tbody tr:hover {
-    background-color: rgba(255, 0, 0, 0.2);
+    background: rgba(255,255,255,0.08);
 }
 
 
-/* EVENT SELECTION */
+/* =================================
+   EVENT SELECTION
+================================= */
 
 .event-selection {
     padding: 20px;
     margin-top: 25px;
 
-    background: rgba(0, 0, 0, 0.75);
-
-    border: 1px solid white;
+    background: rgba(0, 0, 0, 0.8);
     border-radius: 10px;
 }
 
 select {
     display: block;
+
     width: 100%;
     max-width: 350px;
 
@@ -243,6 +240,8 @@ select {
     margin: 12px 0;
 
     border-radius: 5px;
+    background: #222;
+    color: white;
 }
 
 .notify-label {
@@ -251,17 +250,19 @@ select {
 }
 
 .notice {
-    color: #ffcc99;
+    color: #ddd;
     font-size: 14px;
 }
 
 
-/* BUTTONS */
+/* =================================
+   BUTTONS
+================================= */
 
 button {
     padding: 12px 20px;
 
-    background-color: red;
+    background-color: #e31b23;
     color: white;
 
     border: none;
@@ -274,12 +275,14 @@ button {
 }
 
 button:hover {
-    background-color: darkred;
+    background-color: #a80f17;
     transform: scale(1.03);
 }
 
 
-/* LINKS */
+/* =================================
+   LINKS
+================================= */
 
 a {
     color: white;
@@ -289,24 +292,34 @@ a {
     display: inline-block;
     margin-top: 20px;
 
-    color: red;
+    color: #ff5555;
     font-weight: bold;
+    text-decoration: none;
+}
+
+.ticket-link:hover {
+    color: white;
 }
 
 
-/* QUOTE */
+/* =================================
+   QUOTE BOX
+================================= */
 
 .quote-box {
+    width: fit-content;
+    max-width: 100%;
+
     padding: 20px;
 
-    border: 2px solid red;
+    background: rgba(0, 0, 0, 0.8);
     border-radius: 10px;
-
-    background: rgba(0, 0, 0, 0.7);
 }
 
 
-/* LOGIN FORM */
+/* =================================
+   LOGIN FORM
+================================= */
 
 #login-form {
     width: 100%;
@@ -314,10 +327,8 @@ a {
 
     padding: 25px;
 
-    border: 2px solid red;
-    border-radius: 12px;
-
-    background: rgba(0, 0, 0, 0.85);
+    background: rgba(0, 0, 0, 0.88);
+    border-radius: 10px;
 }
 
 #login-form label {
@@ -330,22 +341,28 @@ a {
     padding: 12px;
     margin-top: 8px;
 
-    border: none;
+    background: #222;
+    color: white;
+
+    border: 1px solid #555;
     border-radius: 5px;
 }
 
 
-/* MESSAGES */
+/* =================================
+   MESSAGES
+================================= */
 
 #event-message,
 #login-message {
     margin-top: 15px;
     font-weight: bold;
-    color: lightgreen;
 }
 
 
-/* FOOTER */
+/* =================================
+   FOOTER
+================================= */
 
 footer {
     padding: 25px;
@@ -353,12 +370,18 @@ footer {
 
     text-align: center;
 
-    background-color: black;
-    border-top: 3px solid red;
+    background: rgba(0, 0, 0, 0.9);
+}
+
+footer a {
+    color: #ff5555;
+    text-decoration: none;
 }
 
 
-/* RESPONSIVE DESIGN */
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
 
 @media (max-width: 600px) {
 
@@ -367,7 +390,7 @@ footer {
     }
 
     header h1 {
-        font-size: 25px;
+        font-size: 27px;
     }
 
     nav {
@@ -392,7 +415,9 @@ footer {
 }
 
 
-/* ACCESSIBILITY */
+/* =================================
+   ACCESSIBILITY
+================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
