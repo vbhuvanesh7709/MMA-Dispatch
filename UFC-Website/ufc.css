@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: white;
+    background:
+        linear-gradient(
+            to right,
+            rgba(20, 10, 5, 0.35),
+            rgba(0, 0, 0, 0.1)
+        ),
+        url("ufc-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 0 30px;
+}
+
+header {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+header h2 {
+    color: red;
+    font-size: 25px;
+}
+
+header a {
+    color: white;
+    font-size: 14px;
+}
+
+header nav a {
+    text-decoration: none;
+}
+
+.fighter-animation {
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.fighter-animation img {
+    display: block;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    animation: move-fighter 10s linear infinite alternate;
+}
+
+@keyframes move-fighter {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(100vw - 56px));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fighter-animation img {
+        animation: none;
+    }
+}
+
+a {
+    color: white;
+}
+
+table, th, td {
+    border: 1px solid white;
+    border-collapse: collapse;
+}
+
+.quote-box {
+    width: fit-content;
+    max-width: calc(100% - 2rem);
+    margin: 0;
+    padding: .5rem 1rem;
+    background: rgba(0, 0, 0, .45);
+}
+
+.quote-box p {
+    margin: .5rem 0;
+}
+
+.today-news {
+    float: right;
+    width: 240px;
+    margin: 0 1rem 1rem;
+    padding: 1rem;
+    border: 1px solid white;
+    background: rgba(0, 0, 0, .8);
+}
+
+.today-news img {
+    width: 100%;
+    height: auto;
+}
