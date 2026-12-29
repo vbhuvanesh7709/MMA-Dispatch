@@ -1,178 +1,315 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <title>UFC</title>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="ufc.css">
-    </head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MMA Dispatch | UFC News & Events</title>
+
+    <link rel="stylesheet" href="fullstack.css">
+    <script src="script.js" defer></script>
+</head>
+
 <body>
 
- 
-<header>
-    <h1>MMA Dispatch</h1>
+    <!-- HEADER -->
+    <header id="top">
+
+        <h1>MMA Dispatch</h1>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#fighters">FIGHTERS</a>
+            <a href="#events">EVENTS</a>
+            <a href="#news">NEWS</a>
+            <a href="#join-us">LOG IN</a>
+        </nav>
+
+        <!-- FIGHTER ANIMATION -->
+        <div class="fighter-animation">
+            <img src="champions-under-red-arena-lights.png"
+                 alt="MMA fighters">
+        </div>
+
+    </header>
 
 
+    <!-- HOME -->
+    <section id="home" class="welcome">
 
-<nav>
-    <a href="#home">HOME</a> 
-    <a href="#fighters">FIGHTERS</a> 
-    <a href="#events">EVENTS</a>
-    <a href="#news">NEWS</a> 
-    <a href="#JOIN-US">LOG IN</a> 
-</nav>
+        <a href="https://www.ufc.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            OFFICIAL UFC WEBSITE
+        </a>
 
-<div class="fighter-animation">
-    <img src="champions-under-red-arena-lights.png" alt="MMA fighters">
-</div>
+        <h2>Welcome to MMA Dispatch</h2>
 
-</header>
+        <p>
+            The Ultimate Fighting Championship (UFC) is one of the
+            world's largest mixed martial arts promotion companies.
+        </p>
 
+        <p>
+            Founded on November 12, 1993, it hosts global live events
+            where fighters compete inside an eight-sided cage called
+            the Octagon.
+        </p>
 
-    <a href="https://www.ufc.com/" target="_blank">UFC</a><br> 
+        <p>
+            Fighters use techniques from different martial arts,
+            including boxing, wrestling, kickboxing and Brazilian
+            Jiu-Jitsu.
+        </p>
 
-<h1 id="home"><b><u>Welcome to MMA Dispatch</u></b></h1>
-
-<p>The Ultimate Fighting Championship (UFC) is the world's largest mixed martial arts (MMA) promotion company,</p>
-    <p> headquartered in the Las Vegas, Nevada area and owned by TKO Group Holdings. Founded on November 12, 1993,</p>
-     <p>it hosts global live events—over 750 as of 2026—where fighters compete inside an eight-sided cage called "The Octagon"</p>
-    <p>using striking and grappling techniques from multiple martial arts.</p>
-
-<br><br><br>
-    
-    <main id="news">
-        <aside class="today-news">
-            <h2>Today's News</h2>
-            <img src="fighter-news.png" alt="Memorial portrait of Allan Nascimento">
-            <p>In memory of Allan Nascimento (1991–2026).</p>
-        </aside>
-
-        <h2 id="fighters"><b><u>Top 5 All-time UFC fighers</u></b></h2>
-        <ol>
-            <li>Jon Jones</li>
-            <li>Khabib Nurmagomedov</li>
-            <li>Conor McGregor</li>
-            <li>Ilia toporia</li>
-        <li>Charles Oliveira</li>   
-     </ol>
-       <br><br>
+    </section>
 
 
-     <h2 id="events"><b><u>Upcoming UFC events</u></b></h2><br>
-     <table>
-        <thead>
-            <tr>
-                <th>Rivals</th>
-                <th>Date</th>
-                <th>Venue</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>RenatoMoicano Vs Tom Nolan</td>
-                <td>October 15, 2022</td>
-                <td>TD Garden, Boston</td>
-            </tr>
-            </tbody>
-            <tfoot>
-                <tr>
-                    <td>RandyBrown Vs JacobSmith</td>
-                    <td>November 12, 2022</td>
-                    <td>Madison Square Garden, New York</td>
-                </tr>
-            </tfoot>
-        </table>
+    <!-- MAIN CONTENT -->
+    <main>
 
-      <br><br><br>
-    
-<br><br>
+        <!-- NEWS -->
+        <section id="news">
+
+            <aside class="today-news">
+
+                <h2>Today's News</h2>
+
+                <img src="fighter-news.png"
+                     alt="Memorial portrait of Allan Nascimento">
+
+                <p>In memory of Allan Nascimento (1991–2026).</p>
+
+            </aside>
+
+        </section>
 
 
-<label for="event">Select an event:</label><br>
-<select id="event" name="event">
-    <option value="">Click Here</option>
-    <option value="renato_vs_tom">Renato Moicano Vs Tom Nolan</option>
-    <option value="randy_vs_jacob">Randy Brown Vs Jacob Smith</option>
-</select>
-<label>
-    <input type="checkbox" name="notify">
-        Notify me about this event
-    </input>
-</label>
-<br><br>
+        <!-- FIGHTERS -->
+        <section id="fighters">
 
-<a href="https://www.ufc.com/tickets">CLICK HERE TO BUY TICKETS</a>
+            <h2>Top 5 All-Time UFC Fighters</h2>
 
-<br><br>
+            <ol>
+                <li>Jon Jones</li>
+                <li>Khabib Nurmagomedov</li>
+                <li>Conor McGregor</li>
+                <li>Ilia Topuria</li>
+                <li>Charles Oliveira</li>
+            </ol>
 
-</form>
-     <br><br><br>
-
-        <fieldset class="quote-box">
-            <legend>Today Quote</legend>
-            <p>"The more you sweat in practice, the less you bleed in battle." - Richard Marcinko</p>
-        </fieldset>
+        </section>
 
 
-        <br><br><br>
+        <!-- EVENTS -->
+        <section id="events">
+
+            <h2>Featured UFC Events</h2>
+
+            <p class="notice">
+                Note: The dates below are from your original sample
+                data and are historical, not upcoming events.
+            </p>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Rivals</th>
+                            <th>Date</th>
+                            <th>Venue</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Renato Moicano vs Tom Nolan</td>
+                            <td>October 15, 2022</td>
+                            <td>TD Garden, Boston</td>
+                        </tr>
+
+                        <tr>
+                            <td>Randy Brown vs Jacob Smith</td>
+                            <td>November 12, 2022</td>
+                            <td>Madison Square Garden, New York</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- EVENT SELECTION -->
+            <div class="event-selection">
+
+                <h3>Select an Event</h3>
+
+                <label for="event">Choose your event:</label>
+
+                <select id="event" name="event">
+
+                    <option value="">Click Here</option>
+
+                    <option value="Renato Moicano vs Tom Nolan">
+                        Renato Moicano vs Tom Nolan
+                    </option>
+
+                    <option value="Randy Brown vs Jacob Smith">
+                        Randy Brown vs Jacob Smith
+                    </option>
+
+                </select>
+
+                <label class="notify-label">
+
+                    <input type="checkbox" id="notify">
+
+                    Notify me about this event
+
+                </label>
+
+                <button type="button" id="event-btn">
+                    Confirm Selection
+                </button>
+
+                <p id="event-message" aria-live="polite"></p>
+
+                <a href="https://www.ufc.com/tickets"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="ticket-link">
+
+                    BUY UFC TICKETS
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUOTE -->
+        <section class="quote-box">
+
+            <h2>Today's Quote</h2>
+
+            <p>
+                "The more you sweat in practice, the less you bleed
+                in battle." - Richard Marcinko
+            </p>
+
+        </section>
+
+
+        <!-- MATCH RESULTS -->
+        <section id="results">
+
+            <h2>Recent Match Results</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Match</th>
+                            <th>Event</th>
+                            <th>Winner</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Navajo Stirling vs Jiří Procházka</td>
+                            <td>UFC Fight Night</td>
+                            <td>Navajo Stirling</td>
+                            <td>KO (Round 2)</td>
+                        </tr>
+
+                        <tr>
+                            <td>Ciryl Gane vs Josh Hokit</td>
+                            <td>UFC 334</td>
+                            <td>Ciryl Gane</td>
+                            <td>Submission (Round 4)</td>
+                        </tr>
+
+                        <tr>
+                            <td>Johnny Walker vs Waldo Cortes Acosta</td>
+                            <td>UFC Fight Night</td>
+                            <td>Johnny Walker</td>
+                            <td>Unanimous Decision</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOGIN -->
+        <section id="join-us">
+
+            <h2>JOIN MMA DISPATCH</h2>
+
+            <form id="login-form">
+
+                <label for="email">Email:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="password">Password:</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit">LOG IN</button>
+
+                <p id="login-message" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
     </main>
 
-   <section id="results">
-    <h2>Recent Match Results</h2>
 
-    <table>
-        <thead>
-            <tr>
-                <th>Match</th>
-                <th>Event</th>
-                <th>Winner</th>
-                <th>Result</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Navajo Stirling vs Jiří Procházka</td>
-                <td>UFC Fight Night</td>
-                <td>Navajo Stirling</td>
-                <td>KO (right hook, Round 2)</td>
-            </tr>
-            <tr>
-                <td>Ciryl Gane vs  Josh Hokit</td>
-                <td>UFC 334</td>
-                <td>Ciryl Gane</td>
-                <td>Submission (rear-naked choke, Round 4)</td>
-            </tr>
-            <tr>
-                <td>Johnny Walker vs Waldo Cortes Acosta</td>
-                <td>UFC Fight Night</td>
-                <td>Johnny Walker</td>
-                <td>Decision (Unanimous)</td>
-            </tr>
-        </tbody>
-    </table>
-</section>
+    <!-- FOOTER -->
+    <footer>
 
-<br><br><br>
+        <h2>Contact</h2>
 
-<P id="JOIN-US"><b><u>JOIN US</u></b></P>
+        <p>Email: mma_dispatch@info.com</p>
 
-<form style="border: 2px solid white; padding: 20px; width: 300px; border-radius: 15px;">
-    <label for="email">Email:</label>
-    <input type="email" id="email" placeholder="Enter your email" name="email" required>
-    
-    <br><br>
+        <p>&copy; <span id="year"></span> MMA Dispatch.
+            All rights reserved.
+        </p>
 
-    <label for="password">Password:</label>
-    <input type="password" id="password" placeholder="Enter your password" name="password" required>
+        <a href="#top">Back to Top ↑</a>
 
-    <input type="submit" value="Submit">
+    </footer>
 
-   <section>
-    <h2>Contact</h2>
-    <p>Email: mma_dispatch@info.com</p>
-
-</section>
-
-
-
-</form>
+</body>
 </html>
