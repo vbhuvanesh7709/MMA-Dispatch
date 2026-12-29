@@ -1,102 +1,375 @@
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     min-height: 100vh;
+    padding: 0 25px;
+
     color: white;
+
+    font-family: Arial, sans-serif;
+
     background:
         linear-gradient(
-            to right,
-            rgba(20, 10, 5, 0.35),
-            rgba(0, 0, 0, 0.1)
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.85)
         ),
-        url("ufc-background.png");
+        url("background.png");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    padding: 0 30px;
 }
+
+
+/* HEADER */
 
 header {
     background-color: black;
-    padding: 15px;
+    padding: 20px;
     text-align: center;
+    border-bottom: 3px solid red;
 }
 
-header h2 {
+header h1 {
     color: red;
-    font-size: 25px;
+    font-size: 35px;
+    letter-spacing: 3px;
 }
 
-header a {
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+nav a {
     color: white;
+    text-decoration: none;
     font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-header nav a {
-    text-decoration: none;
+nav a:hover {
+    color: red;
 }
+
+
+/* FIGHTER ANIMATION */
 
 .fighter-animation {
     overflow: hidden;
-    margin-top: 12px;
+    width: 100%;
+    margin-top: 20px;
 }
 
 .fighter-animation img {
     display: block;
-    width: 56px;
-    height: 56px;
+    width: 80px;
+    height: 80px;
     border-radius: 50%;
     object-fit: cover;
-    animation: move-fighter 10s linear infinite alternate;
+
+    animation: move-fighter 8s linear infinite alternate;
 }
 
 @keyframes move-fighter {
+
     from {
         transform: translateX(0);
     }
 
     to {
-        transform: translateX(calc(100vw - 56px));
+        transform: translateX(calc(100vw - 180px));
     }
+
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .fighter-animation img {
-        animation: none;
-    }
+
+/* HEADINGS */
+
+h2 {
+    color: red;
+    text-decoration: underline;
+    margin-bottom: 20px;
 }
 
-a {
-    color: white;
+
+/* HOME */
+
+.welcome {
+    padding: 35px 15px;
+    line-height: 1.8;
 }
 
-table, th, td {
-    border: 1px solid white;
-    border-collapse: collapse;
+.welcome a {
+    color: red;
+    font-weight: bold;
 }
 
-.quote-box {
-    width: fit-content;
-    max-width: calc(100% - 2rem);
-    margin: 0;
-    padding: .5rem 1rem;
-    background: rgba(0, 0, 0, .45);
+
+/* SECTIONS */
+
+section {
+    margin-top: 35px;
+    margin-bottom: 35px;
 }
 
-.quote-box p {
-    margin: .5rem 0;
+
+/* FIGHTER LIST */
+
+ol {
+    line-height: 2.2;
+    font-size: 18px;
 }
+
+
+/* NEWS */
 
 .today-news {
     float: right;
     width: 240px;
-    margin: 0 1rem 1rem;
-    padding: 1rem;
-    border: 1px solid white;
-    background: rgba(0, 0, 0, .8);
+    margin: 0 0 20px 25px;
+    padding: 15px;
+
+    border: 1px solid red;
+    border-radius: 10px;
+
+    background: rgba(0, 0, 0, 0.85);
 }
 
 .today-news img {
     width: 100%;
     height: auto;
+    border-radius: 5px;
+}
+
+
+/* TABLES */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+table, th, td {
+    border: 1px solid white;
+}
+
+th {
+    background-color: darkred;
+    color: white;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 0, 0, 0.2);
+}
+
+
+/* EVENT SELECTION */
+
+.event-selection {
+    padding: 20px;
+    margin-top: 25px;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+select {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+
+    padding: 12px;
+    margin: 12px 0;
+
+    border-radius: 5px;
+}
+
+.notify-label {
+    display: block;
+    margin: 15px 0;
+}
+
+.notice {
+    color: #ffcc99;
+    font-size: 14px;
+}
+
+
+/* BUTTONS */
+
+button {
+    padding: 12px 20px;
+
+    background-color: red;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: darkred;
+    transform: scale(1.03);
+}
+
+
+/* LINKS */
+
+a {
+    color: white;
+}
+
+.ticket-link {
+    display: inline-block;
+    margin-top: 20px;
+
+    color: red;
+    font-weight: bold;
+}
+
+
+/* QUOTE */
+
+.quote-box {
+    padding: 20px;
+
+    border: 2px solid red;
+    border-radius: 10px;
+
+    background: rgba(0, 0, 0, 0.7);
+}
+
+
+/* LOGIN FORM */
+
+#login-form {
+    width: 100%;
+    max-width: 400px;
+
+    padding: 25px;
+
+    border: 2px solid red;
+    border-radius: 12px;
+
+    background: rgba(0, 0, 0, 0.85);
+}
+
+#login-form label {
+    display: block;
+    margin-top: 15px;
+}
+
+#login-form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 5px;
+}
+
+
+/* MESSAGES */
+
+#event-message,
+#login-message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: lightgreen;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    margin-top: 40px;
+
+    text-align: center;
+
+    background-color: black;
+    border-top: 3px solid red;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 0 12px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .today-news {
+        float: none;
+        width: 100%;
+        margin: 0 0 25px;
+    }
+
+    th, td {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    .welcome {
+        padding: 20px 5px;
+    }
+
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
 }
