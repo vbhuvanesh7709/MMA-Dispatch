@@ -1,432 +1,46 @@
-/* =================================
-   GENERAL STYLING
-================================= */
-
+/* Remove borders everywhere */
 * {
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+    border: none !important;
+    outline: none;
 }
 
-body {
-    margin: 0;
-    min-height: 100vh;
-    padding: 0 25px;
-
-    color: white;
-    font-family: Arial, sans-serif;
-
-    background-color: #111;
-
-    background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.45),
-            rgba(0, 0, 0, 0.65)
-        ),
-        url("https://raw.githubusercontent.com/vbhuvanesh7709/UFC-Website/main/ufc-background.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
-
-
-/* =================================
-   HEADER
-================================= */
-
-header {
-    background: rgba(0, 0, 0, 0.85);
-    padding: 20px;
-    text-align: center;
-}
-
-header h1 {
-    color: #e31b23;
-    font-size: 38px;
-    letter-spacing: 3px;
-}
-
-
-/* =================================
-   NAVIGATION
-================================= */
-
-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 30px;
-    margin-top: 20px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-nav a:hover {
-    color: #e31b23;
-}
-
-
-/* =================================
-   MOVING FIGHTER
-================================= */
-
-.fighter-animation {
-    overflow: hidden;
-    width: 100%;
-    margin-top: 20px;
-}
-
-.fighter-animation img {
-    display: block;
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
-    object-fit: cover;
-
-    animation: move-fighter 8s linear infinite alternate;
-}
-
-@keyframes move-fighter {
-
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(calc(100vw - 180px));
-    }
-
-}
-
-
-/* =================================
-   HEADINGS
-================================= */
-
-h2 {
-    color: #ff3333;
-    margin-bottom: 20px;
-}
-
-h3 {
-    color: white;
-}
-
-
-/* =================================
-   HOME SECTION
-================================= */
-
-.welcome {
-    padding: 35px 15px;
-    line-height: 1.8;
-}
-
-.welcome a {
-    color: #ff5555;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-
-/* =================================
-   SECTIONS
-================================= */
-
-section {
-    margin-top: 35px;
-    margin-bottom: 35px;
-}
-
-
-/* =================================
-   FIGHTER LIST
-================================= */
-
-ol {
-    line-height: 2.5;
-    font-size: 18px;
-}
-
-
-/* =================================
-   NEWS SECTION
-================================= */
-
+/* News card */
 .today-news {
-    float: right;
-    width: 240px;
-
-    margin: 0 0 20px 25px;
-    padding: 15px;
-
-    background: rgba(0, 0, 0, 0.88);
+    background: rgba(0, 0, 0, 0.85);
+    border: none;
     border-radius: 10px;
 }
 
-.today-news img {
-    width: 100%;
-    height: auto;
-    border-radius: 6px;
-}
-
-#news::after {
-    content: "";
-    display: block;
-    clear: both;
-}
-
-
-/* =================================
-   TABLES
-================================= */
-
-.table-container {
-    width: 100%;
-    overflow-x: auto;
-}
-
+/* Tables */
 table {
-    width: 100%;
+    border: none;
     border-collapse: collapse;
-    margin-top: 15px;
-
-    background: rgba(0, 0, 0, 0.75);
-}
-
-th {
-    background: rgba(80, 0, 0, 0.9);
-    color: white;
 }
 
 th, td {
-    padding: 14px;
-    text-align: center;
-
-    border-bottom: 1px solid rgba(255,255,255,0.18);
-}
-
-tbody tr:hover {
-    background: rgba(255,255,255,0.08);
-}
-
-
-/* =================================
-   EVENT SELECTION
-================================= */
-
-.event-selection {
-    padding: 20px;
-    margin-top: 25px;
-
-    background: rgba(0, 0, 0, 0.8);
-    border-radius: 10px;
-}
-
-select {
-    display: block;
-
-    width: 100%;
-    max-width: 350px;
-
-    padding: 12px;
-    margin: 12px 0;
-
-    border-radius: 5px;
-    background: #222;
-    color: white;
-}
-
-.notify-label {
-    display: block;
-    margin: 15px 0;
-}
-
-.notice {
-    color: #ddd;
-    font-size: 14px;
-}
-
-
-/* =================================
-   BUTTONS
-================================= */
-
-button {
-    padding: 12px 20px;
-
-    background-color: #e31b23;
-    color: white;
-
     border: none;
-    border-radius: 5px;
-
-    cursor: pointer;
-    font-weight: bold;
-
-    transition: 0.3s;
+    padding: 14px;
 }
 
-button:hover {
-    background-color: #a80f17;
-    transform: scale(1.03);
-}
-
-
-/* =================================
-   LINKS
-================================= */
-
-a {
-    color: white;
-}
-
-.ticket-link {
-    display: inline-block;
-    margin-top: 20px;
-
-    color: #ff5555;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.ticket-link:hover {
-    color: white;
-}
-
-
-/* =================================
-   QUOTE BOX
-================================= */
-
-.quote-box {
-    width: fit-content;
-    max-width: 100%;
-
-    padding: 20px;
-
+/* Event box */
+.event-selection {
+    border: none;
     background: rgba(0, 0, 0, 0.8);
-    border-radius: 10px;
 }
 
+/* Quote */
+.quote-box {
+    border: none;
+    background: rgba(0, 0, 0, 0.8);
+}
 
-/* =================================
-   LOGIN FORM
-================================= */
-
+/* Login */
 #login-form {
-    width: 100%;
-    max-width: 400px;
-
-    padding: 25px;
-
-    background: rgba(0, 0, 0, 0.88);
-    border-radius: 10px;
+    border: none;
+    background: rgba(0, 0, 0, 0.85);
 }
 
-#login-form label {
-    display: block;
-    margin-top: 15px;
-}
-
-#login-form input {
-    width: 100%;
-    padding: 12px;
-    margin-top: 8px;
-
-    background: #222;
-    color: white;
-
-    border: 1px solid #555;
-    border-radius: 5px;
-}
-
-
-/* =================================
-   MESSAGES
-================================= */
-
-#event-message,
-#login-message {
-    margin-top: 15px;
-    font-weight: bold;
-}
-
-
-/* =================================
-   FOOTER
-================================= */
-
-footer {
-    padding: 25px;
-    margin-top: 40px;
-
-    text-align: center;
-
-    background: rgba(0, 0, 0, 0.9);
-}
-
-footer a {
-    color: #ff5555;
-    text-decoration: none;
-}
-
-
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
-
-@media (max-width: 600px) {
-
-    body {
-        padding: 0 12px;
-    }
-
-    header h1 {
-        font-size: 27px;
-    }
-
-    nav {
-        gap: 15px;
-    }
-
-    .today-news {
-        float: none;
-        width: 100%;
-        margin: 0 0 25px;
-    }
-
-    th, td {
-        padding: 9px;
-        font-size: 13px;
-    }
-
-    .welcome {
-        padding: 20px 5px;
-    }
-
-}
-
-
-/* =================================
-   ACCESSIBILITY
-================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation: none !important;
-        transition: none !important;
-    }
-
+/* Header and footer */
+header, footer {
+    border: none;
 }
