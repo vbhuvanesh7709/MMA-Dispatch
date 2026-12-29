@@ -5,27 +5,15 @@
     scroll-behavior: smooth;
 }
 
-body {
+ body {
+    background-image: url("https://www.ufc.com/news/ufc-and-smithnephew-announce-multi-year-marketing-partnership");
+    background-size: cover;       /* Scales the image to fill the entire screen */
+    background-repeat: no-repeat; /* Prevents the image from tiling */
+    background-position: center;  /* Centers the image */
+    background-attachment: fixed; 
+    min-height: 100vh;            
     margin: 0;
-    min-height: 100vh;
-    padding: 0 25px;
-
-    color: white;
-
-    font-family: Arial, sans-serif;
-
-    background:
-        linear-gradient(
-            rgba(0, 0, 0, 0.75),
-            rgba(0, 0, 0, 0.85)
-        ),
-        url("background.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
+  }
 
 .fighter-animation {
     width: 100%;
