@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,312 +6,394 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>MMA Dispatch | UFC News & Events</title>
+    <title>MMA Dispatch</title>
 
-    <link rel="stylesheet" href="ufc.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header id="top">
 
-        <h1>MMA Dispatch</h1>
+    <header>
+        <h1 class="logo">MMA <span>DISPATCH</span></h1>
 
         <nav>
-            <a href="#home">HOME</a>
-            <a href="#fighters">FIGHTERS</a>
-            <a href="#events">EVENTS</a>
-            <a href="#news">NEWS</a>
-            <a href="#join-us">LOG IN</a>
+            <a href="#home">Home</a>
+            <a href="#news">News</a>
+            <a href="#fighters">Fighters</a>
+            <a href="#rankings">Rankings</a>
+            <a href="#events">Events</a>
         </nav>
-
-        <!-- FIGHTER ANIMATION -->
-        <div class="fighter-animation">
-            <img src="https://wallpaperbat.com/img/342962-ufc-logo-wallpaper.jpg"
-                 alt="MMA fighters">
-        </div>
-
     </header>
 
 
+    <!-- HOME SECTION -->
 
-    <!-- HOME -->
-    <section id="home" class="welcome">
+    <section class="hero" id="home">
 
-        <a href="https://www.ufc.com/"
-           target="_blank"
-           rel="noopener noreferrer">
-            OFFICIAL UFC WEBSITE
-        </a>
+        <div class="hero-content">
 
-        <h2>Welcome to MMA Dispatch</h2>
+            <p class="small-heading">THE WORLD OF MIXED MARTIAL ARTS</p>
 
-        <p>
-            The Ultimate Fighting Championship (UFC) is one of the
-            world's largest mixed martial arts promotion companies.
-        </p>
+            <h2>EVERY FIGHT HAS A STORY.</h2>
 
-        <p>
-            Founded on November 12, 1993, it hosts global live events
-            where fighters compete inside an eight-sided cage called
-            the Octagon.
-        </p>
+            <p>
+                Get the latest MMA news, fighter updates,
+                rankings and information about upcoming events.
+            </p>
 
-        <p>
-            Fighters use techniques from different martial arts,
-            including boxing, wrestling, kickboxing and Brazilian
-            Jiu-Jitsu.
-        </p>
+            <a href="#news" class="button">EXPLORE NEWS</a>
+
+        </div>
 
     </section>
 
 
-    <!-- MAIN CONTENT -->
-    <main>
+    <!-- LATEST NEWS -->
 
-        <!-- NEWS -->
-        <section id="news">
+    <section class="section" id="news">
 
-            <aside class="today-news">
+        <h2 class="section-title">LATEST MMA NEWS</h2>
 
-                <h2>Today's News</h2>
+        <div class="news-container">
 
-                <img src="https://cdn.abcotvs.com/dip/images/19624684_080426-cc-getty-allan-nascimento-img.jpg"
-                     alt="Memorial portrait of Allan Nascimento">
-
-                <p>In memory of Allan Nascimento (1991–2026).</p>
-
-            </aside>
-
-        </section>
-
-
-        <!-- FIGHTERS -->
-        <section id="fighters">
-
-            <h2>Top 5 All-Time UFC Fighters</h2>
-
-            <ol>
-                <li>Jon Jones</li>
-                <li>Khabib Nurmagomedov</li>
-                <li>Conor McGregor</li>
-                <li>Ilia Topuria</li>
-                <li>Charles Oliveira</li>
-            </ol>
-
-        </section>
-
-
-        <!-- EVENTS -->
-        <section id="events">
-
-            <h2>Featured UFC Events</h2>
-
-            <p class="notice">
-                Note: The dates below are from your original sample
-                data and are historical, not upcoming events.
-            </p>
-
-            <div class="table-container">
-
-                <table>
-
-                    <thead>
-                        <tr>
-                            <th>Rivals</th>
-                            <th>Date</th>
-                            <th>Venue</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-
-                        <tr>
-                            <td>Renato Moicano vs Tom Nolan</td>
-                            <td>October 15, 2022</td>
-                            <td>TD Garden, Boston</td>
-                        </tr>
-
-                        <tr>
-                            <td>Randy Brown vs Jacob Smith</td>
-                            <td>November 12, 2022</td>
-                            <td>Madison Square Garden, New York</td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
-            </div>
-
-
-            <!-- EVENT SELECTION -->
-            <div class="event-selection">
-
-                <h3>Select an Event</h3>
-
-                <label for="event">Choose your event:</label>
-
-                <select id="event" name="event">
-
-                    <option value="">Click Here</option>
-
-                    <option value="Renato Moicano vs Tom Nolan">
-                        Renato Moicano vs Tom Nolan
-                    </option>
-
-                    <option value="Randy Brown vs Jacob Smith">
-                        Randy Brown vs Jacob Smith
-                    </option>
-
-                </select>
-
-                <label class="notify-label">
-
-                    <input type="checkbox" id="notify">
-
-                    Notify me about this event
-
-                </label>
-
-                <button type="button" id="event-btn">
-                    Confirm Selection
-                </button>
-
-                <p id="event-message" aria-live="polite"></p>
-
-                <a href="https://www.ufc.com/tickets"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="ticket-link">
-
-                    BUY UFC TICKETS
-
+            <div class="news-card">
+                <h3>Championship Updates</h3>
+                <p>
+                    Follow the latest developments in MMA
+                    championship divisions.
+                </p>
+                <a href="https://www.ufc.com/news" target="_blank">
+                    Read More
                 </a>
-
             </div>
 
-        </section>
-
-
-        <!-- QUOTE -->
-        <section class="quote-box">
-
-            <h2>Today's Quote</h2>
-
-            <p>
-                "The more you sweat in practice, the less you bleed
-                in battle." - Richard Marcinko
-            </p>
-
-        </section>
-
-
-        <!-- MATCH RESULTS -->
-        <section id="results">
-
-            <h2>Recent Match Results</h2>
-
-            <div class="table-container">
-
-                <table>
-
-                    <thead>
-                        <tr>
-                            <th>Match</th>
-                            <th>Event</th>
-                            <th>Winner</th>
-                            <th>Result</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-
-                        <tr>
-                            <td>Navajo Stirling vs Jiří Procházka</td>
-                            <td>UFC Fight Night</td>
-                            <td>Navajo Stirling</td>
-                            <td>KO (Round 2)</td>
-                        </tr>
-
-                        <tr>
-                            <td>Ciryl Gane vs Josh Hokit</td>
-                            <td>UFC 334</td>
-                            <td>Ciryl Gane</td>
-                            <td>Submission (Round 4)</td>
-                        </tr>
-
-                        <tr>
-                            <td>Johnny Walker vs Waldo Cortes Acosta</td>
-                            <td>UFC Fight Night</td>
-                            <td>Johnny Walker</td>
-                            <td>Unanimous Decision</td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
+            <div class="news-card">
+                <h3>Fighter Updates</h3>
+                <p>
+                    Stay updated with fighter interviews,
+                    announcements and career news.
+                </p>
+                <a href="https://www.ufc.com/athletes" target="_blank">
+                    Read More
+                </a>
             </div>
 
-        </section>
+            <div class="news-card">
+                <h3>Fight Night</h3>
+                <p>
+                    Discover upcoming fight cards and
+                    important MMA events.
+                </p>
+                <a href="https://www.ufc.com/events" target="_blank">
+                    Read More
+                </a>
+            </div>
+
+        </div>
+
+    </section>
 
 
-        <!-- LOGIN -->
-        <section id="join-us">
+    <!-- ABOUT MMA -->
 
-            <h2>JOIN MMA DISPATCH</h2>
+    <section class="section about">
 
-            <form id="login-form">
+        <h2 class="section-title">ABOUT MMA</h2>
 
-                <label for="email">Email:</label>
+        <p>
+            Mixed Martial Arts (MMA) is a combat sport that
+            combines techniques from different martial arts.
+            Fighters compete using various disciplines and skills.
+        </p>
 
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    required
-                >
+        <h3>Popular MMA disciplines</h3>
 
-                <label for="password">Password:</label>
+        <ul>
+            <li>Boxing</li>
+            <li>Brazilian Jiu-Jitsu</li>
+            <li>Muay Thai</li>
+            <li>Wrestling</li>
+            <li>Kickboxing</li>
+        </ul>
 
-                <input
-                    type="password"
-                    id="password"
-                    name="password"
-                    placeholder="Enter your password"
-                    minlength="8"
-                    required
-                >
+    </section>
 
-                <button type="submit">LOG IN</button>
 
-                <p id="login-message" aria-live="polite"></p>
+    <!-- FIGHTERS -->
 
-            </form>
+    <section class="section" id="fighters">
 
-        </section>
+        <h2 class="section-title">POPULAR FIGHTERS</h2>
 
-    </main>
+        <div class="fighter-container">
+
+            <div class="fighter-card">
+                <div class="fighter-image fighter-one"></div>
+                <h3>Conor McGregor</h3>
+                <p>Former Two-Division Champion</p>
+                <p>Nationality: Irish</p>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-image fighter-two"></div>
+                <h3>Jon Jones</h3>
+                <p>Former Two-Division Champion</p>
+                <p>Nationality: American</p>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-image fighter-three"></div>
+                <h3>Alex Pereira</h3>
+                <p>Former Two-Division Champion</p>
+                <p>Nationality: Brazilian</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ORDERED LIST -->
+
+    <section class="section">
+
+        <h2 class="section-title">TOP MMA DISCIPLINES</h2>
+
+        <p>Some popular martial arts used in MMA:</p>
+
+        <ol>
+            <li>Brazilian Jiu-Jitsu</li>
+            <li>Boxing</li>
+            <li>Wrestling</li>
+            <li>Muay Thai</li>
+            <li>Kickboxing</li>
+        </ol>
+
+    </section>
+
+
+    <!-- UNORDERED LIST -->
+
+    <section class="section">
+
+        <h2 class="section-title">UFC WEIGHT DIVISIONS</h2>
+
+        <ul>
+            <li>Flyweight</li>
+            <li>Bantamweight</li>
+            <li>Featherweight</li>
+            <li>Lightweight</li>
+            <li>Welterweight</li>
+            <li>Middleweight</li>
+            <li>Light Heavyweight</li>
+            <li>Heavyweight</li>
+        </ul>
+
+    </section>
+
+
+    <!-- RANKINGS TABLE -->
+
+    <section class="section" id="rankings">
+
+        <h2 class="section-title">FIGHTER INFORMATION</h2>
+
+        <table>
+
+            <tr>
+                <th>S.No</th>
+                <th>Fighter</th>
+                <th>Nationality</th>
+                <th>Division</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Conor McGregor</td>
+                <td>Irish</td>
+                <td>Lightweight</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Jon Jones</td>
+                <td>American</td>
+                <td>Heavyweight</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Alex Pereira</td>
+                <td>Brazilian</td>
+                <td>Light Heavyweight</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    <!-- DESCRIPTION LIST -->
+
+    <section class="section">
+
+        <h2 class="section-title">MMA TERMINOLOGY</h2>
+
+        <dl>
+
+            <dt>Octagon</dt>
+            <dd>The eight-sided fighting area used in UFC.</dd>
+
+            <dt>Knockout</dt>
+            <dd>A fight-ending result when a fighter cannot continue.</dd>
+
+            <dt>Submission</dt>
+            <dd>A result in which a fighter surrenders.</dd>
+
+            <dt>Decision</dt>
+            <dd>A result decided by the judges.</dd>
+
+        </dl>
+
+    </section>
+
+
+    <!-- EVENTS TABLE -->
+
+    <section class="section" id="events">
+
+        <h2 class="section-title">FIGHT EVENTS</h2>
+
+        <p class="note">
+            Sample historical event information for educational purposes.
+        </p>
+
+        <table>
+
+            <tr>
+                <th>Fight</th>
+                <th>Event</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>Islam Makhachev vs Alexander Volkanovski</td>
+                <td>UFC 284</td>
+                <td>2023</td>
+            </tr>
+
+            <tr>
+                <td>Leon Edwards vs Kamaru Usman</td>
+                <td>UFC 286</td>
+                <td>2023</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    <!-- DROPDOWN AND CHECKLIST -->
+
+    <section class="section fan-section">
+
+        <h2 class="section-title">MMA FAN CORNER</h2>
+
+        <form id="fanForm">
+
+            <label for="fighter">Choose your favourite fighter:</label>
+
+            <select id="fighter" required>
+
+                <option value="">Select a fighter</option>
+                <option value="Conor McGregor">Conor McGregor</option>
+                <option value="Jon Jones">Jon Jones</option>
+                <option value="Alex Pereira">Alex Pereira</option>
+                <option value="Islam Makhachev">Islam Makhachev</option>
+
+            </select>
+
+            <h3>What do you follow?</h3>
+
+            <label>
+                <input type="checkbox" name="interest" value="Fight News">
+                Fight News
+            </label>
+
+            <label>
+                <input type="checkbox" name="interest" value="Rankings">
+                Fighter Rankings
+            </label>
+
+            <label>
+                <input type="checkbox" name="interest" value="Events">
+                Upcoming Events
+            </label>
+
+            <label>
+                <input type="checkbox" name="interest" value="Interviews">
+                Fighter Interviews
+            </label>
+
+            <button type="submit">SUBMIT</button>
+
+        </form>
+
+        <p id="result"></p>
+
+    </section>
+
+
+    <!-- REGISTRATION FORM -->
+
+    <section class="section">
+
+        <h2 class="section-title">JOIN MMA DISPATCH</h2>
+
+        <form id="joinForm">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="4" placeholder="Write something..."></textarea>
+
+            <button type="submit">JOIN NOW</button>
+
+        </form>
+
+        <p id="joinResult"></p>
+
+    </section>
 
 
     <!-- FOOTER -->
+
     <footer>
 
-        <h2>Contact</h2>
+        <h2>MMA DISPATCH</h2>
 
-        <p>Email: mma_dispatch@info.com</p>
+        <p>Your daily destination for MMA updates.</p>
 
-        <p>&copy; <span id="year"></span> MMA Dispatch.
-            All rights reserved.
+        <p>
+            <a href="https://www.ufc.com/" target="_blank">
+                Official UFC Website
+            </a>
         </p>
 
-        <a href="#top">Back to Top ↑</a>
+        <p>College HTML, CSS and JavaScript Project</p>
+
+        <p>© 2026 MMA Dispatch</p>
 
     </footer>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>
