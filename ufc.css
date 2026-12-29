@@ -27,6 +27,29 @@ body {
     background-attachment: fixed;
 }
 
+.fighter-animation {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.fighter-animation img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+
+    animation: move-fighter 6s linear infinite alternate;
+}
+
+@keyframes move-fighter {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(500px);
+    }
+}
 
 <style>
     body {
