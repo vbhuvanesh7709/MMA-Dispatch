@@ -6,12 +6,12 @@
 }
 
 body {
-    background:
+    background-image:
         linear-gradient(
-            rgba(0, 0, 0, 0.65),
-            rgba(0, 0, 0, 0.80)
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.55)
         ),
-        url("https://github.com/vbhuvanesh7709/UFC-Website/blob/main/ufc-background.png?raw=true");
+        url("https://raw.githubusercontent.com/vbhuvanesh7709/UFC-Website/main/ufc-background.png");
 
     background-size: cover;
     background-position: center;
